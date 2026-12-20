@@ -25,6 +25,23 @@ export const products: Product[] = [
   tags: ['Wheels']
 },
 {
+  id: 'uhmw-pe-wheel metal',
+  name: 'UHMW Wheel with Metal Insert',
+  group: 'Wheels',
+  category: 'Wheel',
+  image: images.wheelUhmwMetal,
+  imageAlt: 'UHMW Wheel with Metal Insert',
+  description:
+  'Ultra high molecular weight polyethylene wheel for smooth rolling on industrial floors.',
+  material: 'UHMW-PE',
+  diameter: '',
+  loadCapacity: '',
+  bracketType: '',
+  applications: ['Factories', 'Warehouses', 'Industrial trolleys'],
+  specifications: {},
+  tags: ['Wheels']
+},
+{
   id: 'ci-wheel',
   name: 'CI Wheel',
   group: 'Wheels',

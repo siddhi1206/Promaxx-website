@@ -64,6 +64,8 @@ export const images = {
 
   warehouse: "/banner.png",
 
-  factory: "/factory1.png"
+  factory: "/factory1.png",
+
+  wheelUhmwMetal: "/w1.png"
 
 };
