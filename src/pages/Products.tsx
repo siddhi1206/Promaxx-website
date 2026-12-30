@@ -15,46 +15,52 @@ export function Products() {
   const [selected, setSelected] = useState<Product | null>(null);
 
   usePageMeta({
-    title: 'Wheels & Castors | Promaxx Industries',
+    title: 'Industrial Wheels & Castors Products | Promaxx Industries',
     description:
-    'Browse the Promaxx Industries range of industrial wheels and castors — UHMW-PE, CI and PU-CI wheels, and fixed, swivel, braked, heavy-duty and twin castors.',
+      'Explore industrial wheels and castors from Promaxx Industries, Pune. Our range includes PU-CI, UHMW-PE and CI wheels, fixed and swivel brackets, braked castors and twin-wheel assemblies for material handling applications.',
     path: '/products',
     ogImage: images.castorSwivel
   });
 
-  const visible = useMemo(() => filterProducts(activeFilter), [activeFilter]);
+  const visible = useMemo(
+    () => filterProducts(activeFilter),
+    [activeFilter]
+  );
 
   return (
     <>
       <PageHero
         title="Wheels & Castors"
-        subtitle="Engineered solutions for material handling and industrial applications." />
-      
+        subtitle="Engineered solutions for material handling and industrial applications."
+      />
 
       <section className="bg-white">
         <div className="mx-auto max-w-site px-5 py-14 sm:px-8 lg:px-10 lg:py-20">
           <ProductFilters
             active={activeFilter}
             onChange={setActiveFilter}
-            resultCount={visible.length} />
-          
+            resultCount={visible.length}
+          />
 
-          {visible.length > 0 ?
-          <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {visible.map((product, index) =>
-            <Reveal as="li" key={product.id} index={index} className="flex">
+          {visible.length > 0 ? (
+            <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {visible.map((product, index) => (
+                <Reveal as="li" key={product.id} index={index} className="flex">
                   <div className="w-full">
-                    <ProductCard product={product} onSelect={setSelected} />
+                    <ProductCard
+                      product={product}
+                      onSelect={setSelected}
+                    />
                   </div>
                 </Reveal>
-            )}
-            </ul> :
-
-          <p className="mt-10 border border-ink/10 bg-light p-8 text-center text-sm text-ink/65">
+              ))}
+            </ul>
+          ) : (
+            <p className="mt-10 border border-ink/10 bg-light p-8 text-center text-sm text-ink/65">
               No products match this filter yet. Contact us and we will help identify a
               suitable configuration.
             </p>
-          }
+          )}
 
           <p className="mt-10 border-l-2 border-mustard bg-light px-5 py-4 text-sm leading-relaxed text-ink/70">
             Detailed specifications available on request. Wheel diameters range from 50 mm
@@ -66,10 +72,13 @@ export function Products() {
 
       <FinalCta
         heading="Need Help Choosing a Configuration?"
-        body="Share your application, load requirement and bracket type. Our team can help you identify the appropriate wheel or castor." />
-      
+        body="Share your application, load requirement and bracket type. Our team can help you identify the appropriate wheel or castor."
+      />
 
-      <ProductModal product={selected} onClose={() => setSelected(null)} />
-    </>);
-
+      <ProductModal
+        product={selected}
+        onClose={() => setSelected(null)}
+      />
+    </>
+  );
 }

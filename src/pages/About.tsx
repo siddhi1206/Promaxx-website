@@ -9,28 +9,28 @@ import { FinalCta } from '../components/FinalCta';
 import { images } from '../data/site';
 
 const commitments = [
-{
-  icon: CheckCircle2Icon,
-  title: '100% On-Time Delivery',
-  body: 'High stock levels and disciplined dispatch support delivery within promised timelines.'
-},
-{
-  icon: HeadsetIcon,
-  title: 'Expert Product Selection Guidance',
-  body: 'Our team works through the application, load and configuration before recommending a product.'
-},
-{
-  icon: SearchCheckIcon,
-  title: 'Rigorous Quality Monitoring',
-  body: 'Monitoring and evaluation through manufacturing supports dependable product quality.'
-}];
-
+  {
+    icon: CheckCircle2Icon,
+    title: '100% On-Time Delivery',
+    body: 'High stock levels and disciplined dispatch support delivery within promised timelines.'
+  },
+  {
+    icon: HeadsetIcon,
+    title: 'Expert Product Selection Guidance',
+    body: 'Our team works through the application, load and configuration before recommending a product.'
+  },
+  {
+    icon: SearchCheckIcon,
+    title: 'Rigorous Quality Monitoring',
+    body: 'Monitoring and evaluation through manufacturing supports dependable product quality.'
+  }
+];
 
 export function About() {
   usePageMeta({
-    title: 'About Promaxx Industries | Wheels & Castors Manufacturer',
+    title: 'About Promaxx Industries | Industrial Wheels & Castors Manufacturer',
     description:
-    'Promaxx Industries manufactures wheels and castors for trolleys and material handling equipment used in factories, warehouses and storage facilities.',
+      'Learn about Promaxx Industries, a Pune-based manufacturer of industrial wheels and castors for trolleys, factories, warehouses and material handling equipment.',
     path: '/about',
     ogImage: images.heroCastor
   });
@@ -39,8 +39,8 @@ export function About() {
     <>
       <PageHero
         title="About Promaxx Industries"
-        subtitle="Reliable wheels and castors for demanding industrial applications." />
-      
+        subtitle="Reliable wheels and castors for demanding industrial applications."
+      />
 
       {/* Company overview */}
       <section className="bg-white">
@@ -59,18 +59,18 @@ export function About() {
                 configurations.
               </p>
               <p>
-               Detailed specifications are available through our product catalogue, and
-              our team is available to provide further information and product selection
-               guidance.
+                Detailed specifications are available through our product catalogue, and
+                our team is available to provide further information and product selection
+                guidance.
               </p>
 
               <a
-              href="/Promaxx-Catalogue.pdf"
-              download="Promaxx-Industries-Catalogue.pdf"
-              className="inline-flex items-center justify-center border border-navy bg-navy px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-mustard hover:text-navy"
+                href="/Promaxx-Catalogue.pdf"
+                download="Promaxx-Industries-Catalogue.pdf"
+                className="inline-flex items-center justify-center border border-navy bg-navy px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-mustard hover:text-navy"
               >
-              Download Catalogue
-            </a>
+                Download Catalogue
+              </a>
             </div>
           </Reveal>
 
@@ -82,8 +82,8 @@ export function About() {
               decoding="async"
               width={1000}
               height={1000}
-              className="aspect-square w-full border border-ink/10 bg-light object-cover" />
-            
+              className="aspect-square w-full border border-ink/10 bg-light object-cover"
+            />
           </Reveal>
         </div>
       </section>
@@ -138,8 +138,8 @@ export function About() {
                       {commitment.body}
                     </p>
                   </div>
-                </Reveal>);
-
+                </Reveal>
+              );
             })}
           </ul>
         </div>
@@ -169,6 +169,6 @@ export function About() {
       </section>
 
       <FinalCta />
-    </>);
-
+    </>
+  );
 }
